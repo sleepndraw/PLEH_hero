@@ -1,4 +1,4 @@
-# We Are PLEH — Hero Boilerplate
+# We Are PLEH — Hero
 
 Astro + Three.js + Sass hero section with a draggable, scroll-reactive 3D model.
 
@@ -38,7 +38,4 @@ npm run preview
     --compress draco --texture-compress webp --texture-size 2048
   ```
 
-## Notes / next steps
-- The `#trabajos` section in `src/pages/index.astro` is a placeholder so there's scroll room below the hero — swap in the real "Conócenos" / "Trabajos" / "Contact" sections.
-- Nav links in the header are anchor placeholders (`#conocenos`, `#trabajos`, `#contact`) — point them at real routes/sections as the rest of the site is built out.
-- Scroll-driven range is currently `+=70%` of the viewport height (see `scrollTrigger.end` in `hero-scene.js`) — tune this if you want the shrink/fade to happen over a shorter or longer scroll distance.
+
