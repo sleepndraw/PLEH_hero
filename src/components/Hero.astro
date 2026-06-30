@@ -1,0 +1,31 @@
+---
+import "./hero.scss";
+---
+
+<section class="hero" id="hero">
+  <div class="hero__stage" data-hero-stage>
+    <div class="hero__canvas-wrap" data-hero-canvas-wrap>
+      <canvas
+        class="hero__canvas"
+        data-hero-canvas
+        aria-label="Modelo 3D interactivo: arrastra para rotar"
+        role="img"
+      ></canvas>
+    </div>
+
+    <div class="hero__heading" data-hero-heading>
+      <h1 class="hero__heading-text">Crece con nosotros</h1>
+    </div>
+
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span class="hero__scroll-hint-label">Scroll down</span>
+      <span class="hero__scroll-hint-line"></span>
+      <span class="hero__scroll-hint-arrow"></span>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { initHeroScene } from "../scripts/hero-scene.js";
+  initHeroScene();
+</script>

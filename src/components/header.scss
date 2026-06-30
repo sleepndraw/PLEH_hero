@@ -1,0 +1,84 @@
+@use "../styles/variables" as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: $header-height;
+  padding: 0 $container-padding;
+  border-bottom: 1px solid $color-line;
+  background: rgba(234, 248, 247, 0.65); // semi-transparent version of $color-bg-start
+  backdrop-filter: blur(14px) saturate(160%);
+  -webkit-backdrop-filter: blur(14px) saturate(160%); // Safari support
+
+  @media (max-width: $bp-tablet) {
+    height: $header-height-mobile;
+  }
+}
+
+.header__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header__logo {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.header__wordmark {
+  font-family: $font-display;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+
+  @media (max-width: $bp-tablet) {
+    display: none;
+  }
+}
+
+.header__link {
+  font-size: 18px;
+  font-weight: 500;
+  color: $color-ink;
+  opacity: 0.85;
+    font-family: $font-display;
+
+  transition: opacity 0.2s $ease-default;
+
+  &:hover {
+    opacity: 1;
+  }
+}
+
+.header__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border-radius: 12px;
+  background: $color-ink;
+  color: $color-surface;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: transform 0.25s $ease-default, background 0.25s $ease-default;
+
+  &:hover {
+    background: $color-accent;
+    transform: translateY(-1px);
+  }
+}
